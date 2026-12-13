@@ -5,7 +5,9 @@
   <title>Chessground Game 2</title>
 
   <!-- ✅ Style Chessground -->
-  <link rel="stylesheet" href="https://unpkg.com/chessground@8.2.2/style.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/chessground@8.2.2/assets/chessground.base.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/chessground@8.2.2/assets/chessground.brown.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/chessground@8.2.2/assets/chessground.cburnett.css" />
 
   <style>
     #board {
@@ -21,10 +23,10 @@
   <!-- ✅ chess.js (moteur de règles) -->
   <script src="https://cdnjs.cloudflare.com/ajax/libs/chess.js/0.12.0/chess.min.js"></script>
 
-  <!-- ✅ Chessground UMD : version correcte avec variable globale `Chessground` -->
-  <script src="https://unpkg.com/chessground@8.2.2/dist/umd/chessground.min.js"></script>
+  <!-- Chessground 8 is published as an ES module only (no UMD build) -->
+  <script type="module">
+    import { Chessground } from 'https://cdn.jsdelivr.net/npm/chessground@8.2.2/+esm';
 
-  <script>
     const game = new Chess();
 
     const boardElement = document.getElementById('board');

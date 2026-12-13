@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<!-- Author: Sébastien Paviot (https://github.com/SebastienPaviot) -->
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Games · Sébastien Paviot</title>
+  <meta name="description" content="Small web games that run in the browser: chess and the 5-second game.">
+  <style>
+    :root { color-scheme: light dark; --bg:#f6f7fb; --card:#fff; --fg:#1d2330; --muted:#5d6577; --accent:#5b4bdb; }
+    @media (prefers-color-scheme: dark) { :root { --bg:#12141a; --card:#1c1f28; --fg:#e9ecf3; --muted:#a0a7b8; --accent:#9d92ff; } }
+    * { box-sizing: border-box; }
+    body { margin:0; font:16px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif; background:var(--bg); color:var(--fg); }
+    main { max-width: 860px; margin: 0 auto; padding: 48px 20px; }
+    h1 { margin: 0 0 8px; font-size: 2rem; }
+    p.lead { margin: 0 0 32px; color: var(--muted); }
+    .grid { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }
+    a.card { display:block; padding:20px; border-radius:14px; background:var(--card); color:inherit; text-decoration:none;
+             box-shadow: 0 1px 3px rgba(0,0,0,.08); transition: transform .15s, box-shadow .15s; }
+    a.card:hover, a.card:focus-visible { transform: translateY(-2px); box-shadow: 0 6px 18px rgba(0,0,0,.12); }
+    .emoji { font-size: 2rem; }
+    h2 { margin: 8px 0 4px; font-size: 1.15rem; }
+    .card p { margin: 0; color: var(--muted); font-size: .95rem; }
+    .tag { display:inline-block; margin-top:10px; font-size:.75rem; color:var(--accent); }
+    footer { margin-top: 40px; color: var(--muted); font-size: .9rem; }
+    footer a { color: var(--accent); }
+  </style>
+</head>
+<body>
+<main>
+  <h1>Games</h1>
+  <p class="lead">Small games that run in the browser. Nothing to install.</p>
+  <div class="grid">
+    <a class="card" href="5seconds/">
+      <div class="emoji">🎯</div>
+      <h2>5-second game</h2>
+      <p>A party game: name three things in five seconds. Scores and podium for three players.</p>
+      <span class="tag">In French</span>
+    </a>
+    <a class="card" href="chess/standard/chess.html">
+      <div class="emoji">♟️</div>
+      <h2>Chess</h2>
+      <p>Play white against a computer that plays random moves, on a drag-and-drop board.</p>
+      <span class="tag">chessboard.js</span>
+    </a>
+    <a class="card" href="chess/standard/chess2.html">
+      <div class="emoji">♞</div>
+      <h2>Chess (Chessground)</h2>
+      <p>Same game on the Chessground board (the one used by Lichess), with move highlights.</p>
+      <span class="tag">Chessground</span>
+    </a>
+  </div>
+  <footer>
+    Made by Sébastien Paviot ·
+    <a href="https://github.com/SebastienPaviot/games">Source on GitHub</a> ·
+    <a href="https://medium.com/@paviot.sebastien">Medium</a>
+  </footer>
+</main>
+</body>
+</html>

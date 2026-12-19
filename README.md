@@ -2,7 +2,7 @@
 
 [![Play now](https://img.shields.io/badge/Play_now-in_your_browser-5b4bdb?style=for-the-badge)](https://sebastienpaviot.github.io/games/)
 
-Small web games that run entirely in the browser: no install, no server.
+Small web games that run entirely in the browser: no install, no server. The online version counts visits anonymously with [GoatCounter](https://www.goatcounter.com/): no cookies and no personal data.
 
 | Game | Description | Play |
 |---|---|---|

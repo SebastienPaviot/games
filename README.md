@@ -28,6 +28,10 @@ index.html          Home page listing the games
 chess/standard/     Chess games (chessboard.js and Chessground versions)
 ```
 
+## Feedback and ideas
+
+Something broken, or a feature you would like? [Open an issue](https://github.com/SebastienPaviot/games/issues/new/choose). You need a free GitHub account, and issues are public.
+
 ## License
 
 [MIT](LICENSE) © Sébastien Paviot. The libraries loaded from CDNs (chessboard.js, chess.js, Chessground, jQuery) keep their own licenses.

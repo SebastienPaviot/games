@@ -1,0 +1,27 @@
+name: Report a problem
+description: Something does not work as expected.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: "Issues are public: please leave out anything private."
+  - type: textarea
+    id: what
+    attributes:
+      label: "What happened?"
+      description: "What you did, what you expected, and what you got instead."
+    validations:
+      required: true
+  - type: input
+    id: which
+    attributes:
+      label: "Which game?"
+    validations:
+      required: false
+  - type: input
+    id: device
+    attributes:
+      label: "Your device and browser"
+      placeholder: "Example: Android phone, Chrome"
+    validations:
+      required: false
